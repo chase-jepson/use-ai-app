@@ -1,0 +1,9 @@
+{
+  "page": { "id": "01JMDK9XYNY6RXSED6SDWW50WY", "name": "OpenAI", "url": "https://status.openai.com/" },
+  "status": { "indicator": "none", "description": "All Systems Operational" },
+  "components": [
+    { "id": "o1", "name": "Responses", "status": "degraded_performance" },
+    { "id": "o2", "name": "Codex in ChatGPT Desktop", "status": "operational" },
+    { "id": "o3", "name": "Sora", "status": "operational" }
+  ]
+}

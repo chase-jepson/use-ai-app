@@ -1,0 +1,31 @@
+{
+  "ordinaryUsageAllowed": true,
+  "rateLimits": {
+    "limitId": "codex",
+    "limitName": null,
+    "primary": { "usedPercent": 37, "windowDurationMins": 300, "resetsAt": 1786200000 },
+    "secondary": { "usedPercent": 12, "windowDurationMins": 10080, "resetsAt": 1786500000 },
+    "credits": null,
+    "planType": "pro",
+    "rateLimitReachedType": null
+  },
+  "rateLimitsByLimitId": {
+    "example_model": {
+      "limitId": "example_model",
+      "limitName": "Example-Model",
+      "primary": { "usedPercent": 5, "windowDurationMins": 10080, "resetsAt": 1786500000 },
+      "secondary": null,
+      "planType": "pro"
+    },
+    "codex": {
+      "limitId": "codex",
+      "limitName": null,
+      "primary": { "usedPercent": 37, "windowDurationMins": 300, "resetsAt": 1786200000 },
+      "secondary": { "usedPercent": 12, "windowDurationMins": 10080, "resetsAt": 1786500000 },
+      "planType": "pro"
+    }
+  },
+  "rateLimitResetCredits": null,
+  "accountId": "acct-invented",
+  "rateLimitUpsell": null
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UseAI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="shell" class="shell">
+      <main id="accounts">
+        <div class="empty-state">Loading…</div>
+      </main>
+    </div>
+
+    <div id="settings" class="settings-overlay" hidden>
+      <div class="settings-panel">
+        <h2>Settings</h2>
+
+        <fieldset>
+          <legend>Refresh</legend>
+          <label class="field">
+            <span>Auto-refresh every (seconds)</span>
+            <input type="number" id="set-poll" min="30" max="3600" step="10" />
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Alerts</legend>
+          <label class="check"><input type="checkbox" id="set-alert-session" /> Session (5-hour) alerts</label>
+          <label class="check"><input type="checkbox" id="set-alert-weekly" /> Weekly alerts</label>
+          <label class="field">
+            <span>Alert at % (comma-separated)</span>
+            <input type="text" id="set-thresholds" placeholder="75, 90" />
+          </label>
+          <label class="check"><input type="checkbox" id="set-quiet-enabled" /> Quiet hours (defer alerts)</label>
+          <div class="field-row">
+            <label class="field">
+              <span>From</span>
+              <input type="time" id="set-quiet-start" />
+            </label>
+            <label class="field">
+              <span>Until</span>
+              <input type="time" id="set-quiet-end" />
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Appearance</legend>
+          <label class="field">
+            <span>Theme</span>
+            <select id="set-theme">
+              <option value="coral-dark">Coral Dark (default)</option>
+              <option value="aurora-dark">Aurora Dark</option>
+              <option value="harbor-light">Harbor Light</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Display</legend>
+          <label class="check"><input type="checkbox" id="set-show-session" /> Session row</label>
+          <label class="check"><input type="checkbox" id="set-show-weekly" /> Weekly row</label>
+          <label class="check"><input type="checkbox" id="set-show-model-weekly" /> Per-model weekly row (Codex)</label>
+          <label class="check"><input type="checkbox" id="set-show-tokens" /> Token counts (Claude, in / out)</label>
+          <label class="check"><input type="checkbox" id="set-show-mix" /> Weekly model mix (Claude)</label>
+          <label class="check"><input type="checkbox" id="set-show-sparkline" /> 7-day sparkline (Claude)</label>
+          <label class="check"><input type="checkbox" id="set-show-status" /> Service status lines</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Behavior</legend>
+          <label class="check"><input type="checkbox" id="set-login-launch" /> Launch at login</label>
+          <label class="check"><input type="checkbox" id="set-start-hidden" /> Start hidden (menu bar only)</label>
+        </fieldset>
+
+        <p class="settings-note">
+          Accounts are auto-discovered; edit the config file for account changes.
+        </p>
+        <p id="settings-error" class="settings-error" hidden></p>
+
+        <div class="settings-actions">
+          <button id="settings-cancel">Cancel</button>
+          <button id="settings-save" class="primary">Save</button>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "page": { "id": "tymt9n04zgry", "name": "Claude", "url": "https://status.claude.com" },
+  "status": { "indicator": "none", "description": "All Systems Operational" },
+  "components": [
+    { "id": "c1", "name": "claude.ai", "status": "operational" },
+    { "id": "c2", "name": "Claude API (api.anthropic.com)", "status": "operational" },
+    { "id": "c3", "name": "Claude Code", "status": "operational" }
+  ],
+  "incidents": [],
+  "scheduled_maintenances": []
+}
